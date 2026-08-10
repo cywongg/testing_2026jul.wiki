@@ -144,4 +144,13 @@ await Task.Delay(5000);
 
 
 in terms of whether the method can be paused and resumed later?
+
+
+Save state
+16
+Store local variables
+17
+Register continuation
+18
+Return control
 ~~~
